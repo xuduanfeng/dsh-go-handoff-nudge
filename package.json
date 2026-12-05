@@ -1,0 +1,42 @@
+{
+  "name": "dsh-go-handoff-nudge",
+  "version": "0.2.2",
+  "description": "回合收尾时提醒模型沉淀可复用知识（dsh-Go host-only 插件，无客户端）；随包提供 topic-resume 技能（话题续接流程，项目级同名技能优先）。",
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dsh-bundle",
+    "deepseek",
+    "harness",
+    "plugin",
+    "handoff",
+    "knowledge"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  }
+}

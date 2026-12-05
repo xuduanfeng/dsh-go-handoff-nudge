@@ -1,0 +1,4 @@
+# 挂到 profile 的 cordis.patch.yml（dsh plugin --profile web add 会读 dsh.bundle.patch）
+- insert:
+    - id: dsh-go-handoff-nudge
+      name: dsh-go-handoff-nudge
