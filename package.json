@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-handoff-nudge",
-  "version": "0.2.3",
+  "version": "0.2.5",
   "description": "回合收尾时提醒模型沉淀可复用知识（dsh-Go host-only 插件，无客户端）；随包提供 topic-resume 技能（话题续接流程，项目级同名技能优先）。",
   "repository": {
     "type": "git",
